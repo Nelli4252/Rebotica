@@ -1,0 +1,21 @@
+body {
+font-family:Arial,sans-serif;
+}
+.header{
+background-color:khaki;
+padding:15px
+}
+.menu{
+background-color:darkkhaki;
+padding:15px;
+width:20%
+}
+.main{
+display:flex
+}
+img {
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.7);
+    margin: 10px
+}
